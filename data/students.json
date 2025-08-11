@@ -1,0 +1,44 @@
+[
+    {
+        "id": "6899ad1bb4805",
+        "name": "fahim",
+        "age": "27",
+        "email": "fahim2@gmail.com",
+        "course": "English2"
+    },
+    {
+        "id": "6899ad383972c",
+        "name": "Arif",
+        "age": "28",
+        "email": "arif@gmail.com",
+        "course": "CSE"
+    },
+    {
+        "id": "6899ad4be69f4",
+        "name": "Abir",
+        "age": "30",
+        "email": "abir@gmail.com",
+        "course": "CSE"
+    },
+    {
+        "id": "6899ad7035500",
+        "name": "Nabil",
+        "age": "29",
+        "email": "nabil@gmail.com",
+        "course": "Software development"
+    },
+    {
+        "id": "6899ad945480c",
+        "name": "Faisal",
+        "age": "28",
+        "email": "faisal@gmail.com",
+        "course": "Math"
+    },
+    {
+        "id": "6899aef6eb572",
+        "name": "kamal",
+        "age": "34",
+        "email": "kalam@gmail.com",
+        "course": "Chemistry"
+    }
+]
